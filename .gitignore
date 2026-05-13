@@ -1,1 +1,3 @@
+config.json*.bat
+*.sh
 config.json
