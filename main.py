@@ -79,7 +79,7 @@ def close(*event) :
             show(f"Tu a gagné, décimales suivante : {get_next_term(len(user_input) + 1)}{get_next_term(len(user_input) + 2)}. Appuie sur Entrer pour fermer", "green")
             win = True
     else :
-        valider(.)
+        valider()
 
 
 def clavier(event):
@@ -112,7 +112,7 @@ def clavier(event):
     pi_input.config(text='3.' + user_input)
     valider()
 
-
+root.protocol("WM_DELETE_WINDOW", lambda: None)
 root.bind("<Key>", clavier)
 root.bind("<Return>", close)
 
