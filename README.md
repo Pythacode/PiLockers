@@ -1,5 +1,5 @@
 # PiLockers
-Un écran de vérouillage qui demande des valeurs de π (pi) de plus en plus grande
+Un écran de vérouillage qui demande de plus en plus de décimals de pi
 
 ## Sommaire
 
@@ -14,11 +14,11 @@ Pour installer l'app, vous pouvez [télécharger un executable depuis les releas
 ### Dépendance :
 
 - Python 3
+- Tkinter
 
 ## Fonctionnement
 
 Vous pouvez utiliser un des fichier shell fourni pour lancer le script (Penser à le rendre executable avant) ou configurer votre PC pour le lancer automatiquement.
-Dans le cas ou vous oubliez les décimals vous pouvez utiliser `Ctrl + Shift + L` pour quitter l'application.
 
 > [!IMPORTANT]
 > Ce projet est sous licence Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0).<br>
